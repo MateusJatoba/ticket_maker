@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conference Ticket Generator</title>
+  
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+</head>
+<body>
+  
+  <main class="ticket-app" role="main">
+    
+    <div class="ticket-background" aria-hidden="true">
+      <img src="assets/images/background-desktop.png" 
+           alt="background" 
+           class="bg-main" 
+           style="position:fixed;top:0;left:0;width:100vw;height:100vh;object-fit:cover;z-index:0;">
+     
+      <img src="assets/images/pattern-squiggly-line-top.svg" 
+           alt="squiggly-top" 
+           class="bg-squiggly-top" 
+           style="position:fixed;top:0;left:0;width:100vw;z-index:2;pointer-events:none;">
+      
+      <img src="assets/images/pattern-squiggly-line-bottom-desktop.svg" 
+           alt="squiggly-bottom" 
+           class="bg-squiggly-bottom" 
+           style="position:fixed;bottom:0;left:0;width:100vw;z-index:2;pointer-events:none;">
+      
+    </div> 
+    
+    <section class="ticket-form-card" aria-label="Formulário de inscrição para a Coding Conf">
+      
+      <div class="ticket-header">
+        <img src="./assets/images/logo-mark.svg" 
+             alt="Logo Coding Conf" 
+             class="ticket-logo" 
+             aria-hidden="true">
+        <span class="ticket-brand">Coding Conf</span>
+      </div>
+      <!-- ponto médio!! atenção -->
+      <h1 class="ticket-title">
+        <span lang="pt">Sua Jornada para a Coding Conf</span><br>
+        <span class="ticket-title-year">2025 Começa Aqui!</span>
+      </h1>
+      
+      <p class="ticket-subtitle">Garanta sua vaga na maior conferência de programação do próximo ano.</p>
+      
+      <form class="ticket-form" autocomplete="off" aria-describedby="form-desc">
+        
+        <div id="form-desc" class="sr-only">Preencha os campos para gerar seu ingresso personalizado.</div>
+        
+        <label class="form-label" for="input-avatar">Foto de Perfil</label>
+        <!--------------------------------------- upload!!!------------------------------------------------------------------ -->
+        <div class="avatar-upload" 
+             id="avatar-drop-zone" 
+             tabindex="0" 
+             aria-label="Área para upload de foto de perfil">
+          
+          <img src="./assets/images/icon-upload.svg" 
+               alt="Upload" 
+               class="avatar-upload-icon" 
+               aria-hidden="true">
+          
+          <span>Arraste ou clique para enviar</span>
+          
+          <input type="file" 
+                 id="input-avatar" 
+                 name="avatar" 
+                 accept="image/png, image/jpeg" 
+                 style="display:none;" 
+                 aria-label="Selecionar foto de perfil">
+          
+          <div id="avatar-action-buttons" 
+               style="display:none; flex-direction:row; gap:0.7rem; justify-content:center; margin-top:0.7rem;">
+            
+            <button type="button" 
+                    id="btn-remove-avatar" 
+                    class="avatar-action-btn">
+              Remover imagem
+            </button>
+            
+            <button type="button" 
+                    id="btn-change-avatar" 
+                    class="avatar-action-btn">
+              Mudar imagem
+            </button>
+          </div>
+        </div>
+        
+        <small class="avatar-upload-info">Envie sua foto (.JPG ou .PNG, até 5MB).</small>
+        
+        <div class="input-group">
+          <small class="form-input-desc">Nome Completo</small>
+          <label for="input-fullname" class="form-label sr-only">Nome Completo</label>
+          <input class="form-input" 
+                 type="text" 
+                 id="input-fullname" 
+                 name="fullname" 
+                 placeholder="Digite seu nome" 
+                 required 
+                 autocomplete="name">
+        </div>
+        
+        <div class="input-group">
+          <small class="form-input-desc">E-mail</small>
+          <label for="input-email" class="form-label sr-only">E-mail</label>
+          <input class="form-input" 
+                 type="email" 
+                 id="input-email" 
+                 name="email" 
+                 placeholder="exemplo@email.com" 
+                 required 
+                 autocomplete="email">
+        </div>
+        
+        <div class="input-group">
+          <small class="form-input-desc">Usuário GitHub</small>
+          <label for="input-github" class="form-label sr-only">Usuário GitHub</label>
+          <input class="form-input" 
+                 type="text" 
+                 id="input-github" 
+                 name="github" 
+                 placeholder="@seuusuario" 
+                 required 
+                 autocomplete="username">
+        </div>
+        
+        <button type="submit" 
+                class="form-submit-btn" 
+                aria-label="Gerar Meu Ingresso">
+          Gerar Meu Ingresso
+        </button>
+      </form>
+    </section>
+  </main>
+  
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>

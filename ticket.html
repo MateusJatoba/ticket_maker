@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Ticket - Coding Conf</title>
+    <link rel="stylesheet" href="ticket.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <style>
+
+        :root {
+            --neutral-0: hsl(0, 0%, 100%);
+            --neutral-300: hsl(252, 6%, 83%);
+            --neutral-900: hsl(248, 70%, 10%);
+            --orange-500: hsl(7, 88%, 67%);
+            --accent-orange: #FF8C69;
+            --background-dark: #200040;
+            --background-darker: #1a1333;
+        }
+        html, body {
+                    margin: 0;
+                    padding: 0;
+                    font-family: 'Inconsolata', monospace;
+                    background: radial-gradient(ellipse at 60% 40%, var(--neutral-900) 70%, #1a1333 100%);
+                    color: var(--neutral-0);
+                    overflow-x: hidden;
+                    min-height: 100vh;
+                }
+        * {
+            box-sizing: border-box;
+        }
+        
+    </style>
+</head>
+<body>
+  <main class="conf-main" role="main">
+    
+
+    <div class="conf-bg" >
+      <img src="assets/images/background-desktop.png" 
+           alt="background" 
+           class="bg-main" 
+           style="position:fixed;top:0;left:0;width:100vw;height:100vh;object-fit:cover;z-index:0;">
+     
+      <img src="assets/images/pattern-squiggly-line-top.svg" 
+           alt="squiggly-top" 
+           class="bg-squiggly-top" 
+           style="position:fixed;top:0;left:0;width:100vw;z-index:2;pointer-events:none;">
+      
+      <img src="assets/images/pattern-squiggly-line-bottom-desktop.svg" 
+           alt="squiggly-bottom" 
+           class="bg-squiggly-bottom destop-only" 
+           style="position:fixed;bottom:0;left:0;width:100vw;z-index:2;pointer-events:none;">
+
+      
+    </div> 
+
+  <main class="ticket-main">
+    <div class="ticket-header">
+      <img src="assets/images/logo-mark.svg" alt="Coding Conf" class="ticket-logo-mark">
+      <span class="ticket-header-text">Coding Conf</span>
+    </div>
+    
+    <h1 class="ticket-title">
+      Parabéns, <span class="highlight" id="ticket-name">Mateus Jatobá</span>!<br>
+      Seu Ticket está pronto.
+    </h1>
+    <!-- -------------------------atenção ------------------------------->
+    <p class="ticket-desc">
+      Nós enviamos seu Ticket para o email <span class="ticket-email" id="ticket-email">mateusjatobalima@email.com</span> e mandaremos possíveis atualizações do evento.
+    </p>
+    
+    <section class="ticket-card">
+      <div class="ticket-card-bg">
+        <div class="ticket-card-content">
+          <div class="ticket-card-left">
+            <div class="ticket-card-header">
+              <img src="assets/images/logo-mark.svg" alt="Logo" class="ticket-card-logo">
+              <span class="ticket-card-title">Coding Conf</span>
+            </div>
+
+            <div class="ticket-card-date">25 Agosto, 2025 / Salvador, BA</div>
+
+            <div class="ticket-card-user">
+              <img src="assets/images/image-avatar.jpg" alt="Avatar" class="ticket-avatar" id="ticket-avatar">
+              <div class="ticket-user-info">
+                <div class="ticket-user-name" id="ticket-user-name">Mateus Jatobá de Luna Freire Lima</div>
+                <div class="ticket-user-github">
+                  <img src="assets/images/icon-github.svg" alt="GitHub" class="ticket-github-icon">
+                  <span id="ticket-github">@MateusJatoba</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ticket-card-right">
+            <div class="ticket-card-code">#01701</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="ticket.js"></script>
+</body>
+</html>

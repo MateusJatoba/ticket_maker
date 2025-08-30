@@ -1,0 +1,349 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;500;700;800&display=swap');
+
+:root {
+  --neutral-0: hsl(0, 0%, 100%);
+  --neutral-300: hsl(252, 6%, 83%);
+  --neutral-900: hsl(248, 70%, 10%);
+  --orange-500: hsl(7, 88%, 67%);
+  --accent-orange: #FF8C69;
+  --background-dark: #200040;
+  --background-darker: #1a1333;
+  --accent-orange-duplicate: #FF8C69;
+}
+
+.bg-lines, .bg-squiggly-top, .bg-squiggly-bottom, .bg-circle {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  z-index: 0;
+}
+
+.bg-lines { 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%; 
+  opacity: 0.1;
+  opacity: 0.1;
+}
+
+.bg-squiggly-top { 
+  top: 0; 
+  right: 0; 
+  width: 100%; 
+  opacity: 0.8;
+}
+
+.bg-squiggly-bottom { 
+  bottom: 0; 
+  left: 0; 
+  width: 100%; 
+  opacity: 0.8;
+}
+
+.bg-circle { 
+  left: 0; 
+  bottom: -80px; 
+  width: 480px; 
+  max-width: 60vw; 
+  opacity: 0.3;
+  opacity: 0.3;
+}
+
+.ticket-main {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  justify-content: flex-start;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+@media (min-width: 1200px) {
+  .ticket-main {
+    padding: 2rem 2rem;
+    justify-content: center;
+    justify-content: center;
+  }
+}
+
+.ticket-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+}
+
+.ticket-logo-mark {
+  width: 32px;
+  height: 32px;
+  width: 32px;
+}
+
+.ticket-header-text {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--neutral-0);
+  color: var(--neutral-0);
+}
+
+.ticket-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 4rem 0 1.5rem 0;
+  line-height: 1.2;
+  max-width: 800px;
+  max-width: 800px;
+}
+
+@media (min-width: 1200px) {
+  .ticket-title {
+    font-size: 2.5rem;
+    margin: 2rem 0 1rem 0;
+    margin: 2rem 0 1rem 0;
+  }
+}
+
+.ticket-title .highlight {
+  color: var(--accent-orange);
+  color: var(--accent-orange);
+}
+
+.ticket-desc {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  color: var(--neutral-300);
+  max-width: 600px;
+  line-height: 1.5;
+  line-height: 1.5;
+}
+
+@media (min-width: 1200px) {
+  .ticket-desc {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+  }
+}
+
+.ticket-email {
+  color: var(--accent-orange);
+  font-weight: 700;
+}
+
+.ticket-card {
+  max-width: 600px;
+  width: 90%;
+  margin: 0 auto;
+  position: relative;
+  aspect-ratio: 600/280;
+}
+
+.ticket-card-bg {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: url('assets/images/pattern-ticket.svg') no-repeat center center;
+  background-size: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ticket-card-content {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 86px;
+  gap: 0;
+  align-items: start;
+  padding: 0;
+  background: transparent;
+}
+
+.ticket-card-left {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(100% - 86px);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6% 6% 6% 6%;
+}
+
+.ticket-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 5%;
+}
+
+.ticket-card-logo {
+  width: 8%;
+  height: auto;
+  max-width: 32px;
+  min-width: 24px;
+}
+
+.ticket-card-title {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  font-weight: 800;
+  color: var(--neutral-0);
+}
+
+.ticket-card-date {
+  font-size: clamp(0.8rem, 2.5vw, 1rem);
+  color: var(--neutral-300);
+  font-weight: 500;
+  margin-top: 3%;
+}
+
+.ticket-card-user {
+  display: flex;
+  align-items: center;
+  gap: 3%;
+  margin-bottom: 5%;
+}
+
+.ticket-avatar {
+  width: 15%;
+  height: auto;
+  max-width: 54px;
+  min-width: 40px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent-orange);
+}
+
+.ticket-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.ticket-user-name {
+  font-weight: 700;
+  font-size: clamp(0.9rem, 2.8vw, 1.1rem);
+  color: var(--neutral-0);
+}
+
+.ticket-user-github {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: clamp(0.8rem, 2.5vw, 0.95rem);
+  color: var(--neutral-300);
+}
+
+.ticket-github-icon {
+  width: 1.2em;
+  height: 1.2em;
+}
+
+.ticket-card-right {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 86px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.ticket-card-code {
+  transform: rotate(-90deg);
+  transform-origin: center;
+  color: var(--neutral-0);
+  font-size: clamp(0.9rem, 2.8vw, 1.1rem);
+  font-weight: 700;
+  font-family: 'Inconsolata', monospace;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  text-shadow: 0 0 10px rgba(255, 140, 105, 0.3);
+}
+
+@media (max-width: 430px) {
+  .ticket-main {
+    padding: 1rem 0.5rem;
+  }
+  .ticket-header {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin-bottom: 1.5rem;
+    justify-content: center;
+  }
+  .ticket-title {
+    font-size: 2rem;
+    margin: 1rem 0 1rem 0;
+  }
+  .ticket-desc {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+  .ticket-card {
+    aspect-ratio: 400/187;
+  }
+  .ticket-card-left {
+    padding: 6% 6% 6% 6%;
+  }
+  .ticket-card-header {
+    margin-top: 6%;
+  }
+  .ticket-card-date {
+    margin-top: 4%;
+  }
+  .ticket-card-user {
+    margin-bottom: 6%;
+  }
+  .ticket-card-logo {
+    min-width: 20px;
+  }
+  .ticket-avatar {
+    min-width: 36px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 820px) {
+  .ticket-main {
+    padding: 2rem 1.5rem;
+  }
+  .ticket-title {
+    font-size: 2.5rem;
+  }
+  .ticket-card {
+    aspect-ratio: 500/233;
+  }
+  .ticket-card-left {
+    padding: 4.5% 4.5% 4.5% 4.5%;
+  }
+}
+
+@media (max-width: 344px) {
+  .ticket-main {
+    padding: 0.5rem;
+  }
+  .ticket-title {
+    font-size: 1.8rem;
+  }
+  .ticket-desc {
+    font-size: 0.9rem;
+  }
+  .ticket-card {
+    aspect-ratio: 350/163;
+  }
+  .ticket-card-left {
+    padding: 7;
+    }
+}
