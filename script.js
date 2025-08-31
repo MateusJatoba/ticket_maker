@@ -46,13 +46,13 @@ function processForm(e) {
   
   // 1. Como altero para validar que a pessoa escreveu apenas o primeiro nome (sem regex);
   //    - Podemos verificar se existe algum espaço no input:
-  //      if !(name.includes(' ')) { /* não é só primeiro nome */ }
+  //      if (name.includes(' ')) { /* não é só primeiro nome */ }
   
   // 2. Como altero para validar que escreveu nome e sobrenome (considerando que utilize apenas um campo de input para isso e sem regex). 
   //    - Basta checar se há pelo menos um espaço:
   //      if (!name.includes(' ')) { /* falta sobrenome */ }
   
-  // 3. Como posso alterar minha página para mover a validação de erro para que ela seja apresentada de uma forma diferente?
+  // Como posso alterar minha página para mover a validação de erro para que ela seja apresentada de uma forma diferente?
 
   
   // 4. Validação em vermelho abaixo do input:
@@ -84,7 +84,7 @@ function processForm(e) {
   //      document.getElementById('input-github').value = github;
 
 
-// 11. Como posso validar que o usuário digitou uma senha com pelo menos 6 caracteres e exibir o erro como toast no canto superior da página?
+// 11. Como posso validar que o usuário digitou uma senha com pelo menos 6 caracteres e exibir o erro como alert?
 //   if (senha.length < 6) {
 //      alert("⚠️ Senha muito curta (mínimo 6 caracteres)");
 //      return;
